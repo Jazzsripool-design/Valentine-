@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Happy Valentine 💖</title>
+
+<style>
+    body {
+        background: linear-gradient(#ff9a9e, #fad0c4);
+        font-family: 'Arial', sans-serif;
+        text-align: center;
+        padding-top: 50px;
+        color: #fff;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    img {
+        width: 250px;
+        border-radius: 20px;
+        margin-top: 20px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+
+    button {
+        background-color: #ff4d6d;
+        border: none;
+        padding: 15px 30px;
+        font-size: 18px;
+        color: white;
+        border-radius: 30px;
+        cursor: pointer;
+        margin-top: 20px;
+    }
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Valentine</title>
+
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      background-color: #fff0f5;
+      padding: 30px;
+    }
+
+    button {
+      padding: 12px 20px;
+      font-size: 18px;
+      background-color: #ff69b4;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #ff1e4d;
+    }
+
+    #message {
+      margin-top: 25px;
+      font-size: 22px;
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>💝 Happy Valentine’s Day 💝</h1>
+
+  <p>ให้อาหมิวคนน่ารักของเค้า</p>
+
+  <button onclick="showLove()">กดเพื่อรับเซอร์ไพรส์ 💌</button>
+
+  <div id="message">
+    <p>รักเธอมากนะ 💖</p>
+    <p>ขอบคุณที่เข้ามาเป็นแฟนเค้า</p>
+    <p>อยู่ด้วยกันไปนานๆนะ 😊</p>
+  </div>
+
+  <script>
+    function showLove() {
+      document.getElementById("message").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
